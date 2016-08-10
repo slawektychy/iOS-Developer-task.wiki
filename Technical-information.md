@@ -1,5 +1,3 @@
-## Technical information
-
 * Project is created in Visual Studio 2015
 * Used .net framework version 4.5.2
 * Can use MS SQL Database or XML file to storage data (instructions below)
